@@ -1,6 +1,6 @@
 Project Showcase: AI-Based Ambulance Dispatch System
 
-I'm excited to share one of my university projects: an **Ambulance Dispatch System**, developed as part of my Artificial Intelligence coursework at COMSATS University Islamabad.
+I'm excited to share one of my university projects: an Ambulance Dispatch System.
 
 The project simulates emergency ambulance dispatch in a city and uses graph search algorithms to determine routes, assign ambulances, and select suitable hospitals.
 
@@ -20,4 +20,4 @@ It was a valuable learning experience in algorithm implementation, problem-solvi
 
 Looking forward to building more practical projects and continuing to improve my skills in Software Engineering and Artificial Intelligence. 
 
-#ArtificialIntelligence #Python #SoftwareEngineering #AI #GraphSearch #AStar #BFS #StudentProject #COMSATS
+#ArtificialIntelligence #Python #SoftwareEngineering #AI #GraphSearch #AStar #BFS #StudentProject 
