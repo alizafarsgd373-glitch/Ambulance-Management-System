@@ -18,6 +18,6 @@ Working on this project helped me understand how AI search algorithms can be app
 
 It was a valuable learning experience in algorithm implementation, problem-solving, GUI development, and building a complete simulation from scratch.
 
-Looking forward to building more practical projects and continuing to improve my skills in Software Engineering and Artificial Intelligence. 🚀
+Looking forward to building more practical projects and continuing to improve my skills in Software Engineering and Artificial Intelligence. 
 
 #ArtificialIntelligence #Python #SoftwareEngineering #AI #GraphSearch #AStar #BFS #StudentProject #COMSATS
